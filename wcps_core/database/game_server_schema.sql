@@ -97,7 +97,8 @@ CREATE TABLE `users` (
   `money` int(10) unsigned NOT NULL DEFAULT 30000,
   `premium` tinyint(3) unsigned DEFAULT 0,
   `premium_expiredate` bigint(20) unsigned NOT NULL DEFAULT 0,
-  PRIMARY KEY (`id`)
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `username` (`username`)
 ) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 /*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
